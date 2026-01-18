@@ -10,7 +10,7 @@ pipeline {
 
   environment {
     
-    registry = 211125431540.dkr.ecr.us-east-1.amazonaws.com/devops_repository
+    registry = '211125431540.dkr.ecr.us-east-1.amazonaws.com/devops_repository'
     registryCredentials = 'jenkins-ecr'
     dockerimage = ''
 
@@ -23,7 +23,7 @@ pipeline {
           steps {
 
             git branch: 'main', url: 'https://github.com/EVT98/jenkins-ecr-pipeline.git'
-            
+
           }
 
         }
